@@ -16,14 +16,14 @@ cask "vexdom" do
   end
 
   auto_updates true
+  depends_on macos: :sonoma
 
   app "Vexdom.app"
   binary "#{appdir}/Vexdom.app/Contents/MacOS/vexdom"
 
   # Ad-hoc signed (no Developer ID): Gatekeeper rejects a quarantined copy.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Vexdom.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Vexdom.app"]
   end
 
   uninstall quit: "com.vexdom.desktop"
