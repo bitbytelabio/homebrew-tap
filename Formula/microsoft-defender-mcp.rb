@@ -10,23 +10,23 @@ class MicrosoftDefenderMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.0.0/microsoft-defender-mcp-server-3.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "02ef633290019bdfbb70313a3fddd7d2fba12eecd2e3a1b699ae0e3aae8d13f4"
+      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.1.0/microsoft-defender-mcp-server-3.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c6c4d8442a1bde3095979e40c42fdc71c07a4367dd9bb6ac2d83f40bb79c60d8"
     end
     on_intel do
-      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.0.0/microsoft-defender-mcp-server-3.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1df8c14e6b3dd7f2b997e2a4ef6ee2077866056cb1bbc0c9c8e3b2b4f0d65b02"
+      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.1.0/microsoft-defender-mcp-server-3.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "03cdc350cc4a44a9e3cfc164812b4b25c5b91f2ad3de43405bac79cb166d9c16"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.0.0/microsoft-defender-mcp-server-3.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5afc5fcf85196bb086b896fab662a2df24b82c74197c0c1f5be4f0908d98275b"
+      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.1.0/microsoft-defender-mcp-server-3.1.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4ab93fe07fe4fd6bc7b9105a490942ff39bbf4f52472b9d29a60bda32da14912"
     end
     on_intel do
-      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.0.0/microsoft-defender-mcp-server-3.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "01ef9177a8d41a3a278a7d22da2ab2e9dbcc097ad571d48d389fcc62cb895eee"
+      url "https://github.com/bitbytelabio/microsoft-defender-mcp/releases/download/v3.1.0/microsoft-defender-mcp-server-3.1.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7b6d11501d2467bcb5502812a8e3910be1b99f802aa4027fb6c14a502778d885"
     end
   end
 
