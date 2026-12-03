@@ -1,9 +1,9 @@
 cask "vexdom" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.11.3"
-  sha256 arm:   "30d0271d7660f3af7187564fce6a03cdfefa37d5af336599341bbd8ed5fcf562",
-         intel: "3f69f44055ee2244c037e12bb713187ffc67dca0c14c4ab729b979d624708630"
+  version "0.11.6"
+  sha256 arm:   "e1b557a57df4c02265a229c30353969014b887c8a09e4037287374b917ed8181",
+         intel: "a17d17ef99170cf14a6857274ccc62f081ba44fb3dce9e796e13730bee042d27"
 
   url "https://github.com/bitbytelabio/vexdom/releases/download/v#{version}/Vexdom-#{version}-#{arch}-apple-darwin.dmg"
   name "Vexdom"
