@@ -10,23 +10,23 @@ class Rbw < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nguyenthdat/rbw/releases/download/v1.16.1/rbw-aarch64-apple-darwin.tar.gz"
-      sha256 "bc39d1e8fe1a0131833f1127a725bdc63c60228016a9eec775e8cbea4ae0bcfd"
+      url "https://github.com/nguyenthdat/rbw/releases/download/v1.17.0/rbw-aarch64-apple-darwin.tar.gz"
+      sha256 "7c53ab8e15f0b4eb582aeff374ab62e0c34ba504b7be6375bda6b75ebabecdaf"
     end
     on_intel do
-      url "https://github.com/nguyenthdat/rbw/releases/download/v1.16.1/rbw-x86_64-apple-darwin.tar.gz"
-      sha256 "5b2cb14d4f421b82f5d227b7a56fe16737a1c5f9ff12140c44d2c32aba76a5e9"
+      url "https://github.com/nguyenthdat/rbw/releases/download/v1.17.0/rbw-x86_64-apple-darwin.tar.gz"
+      sha256 "c643d336544fbeef187fb9415ee3411b67dd97461c6d506da00d17a3c2ba7de8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nguyenthdat/rbw/releases/download/v1.16.1/rbw-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8d41f88675bbc313e5ec545226df640d10a5f15096a9455643054e57f0050352"
+      url "https://github.com/nguyenthdat/rbw/releases/download/v1.17.0/rbw-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3c347ef0ba1f5b51747e6ae9ea0619958cc0e5ea586e40fdc287d608027b56bd"
     end
     on_intel do
-      url "https://github.com/nguyenthdat/rbw/releases/download/v1.16.1/rbw-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "51365435c0721be70ed5fd0816f2f4b3dceaf772a7729ec51e686da68b59fa9f"
+      url "https://github.com/nguyenthdat/rbw/releases/download/v1.17.0/rbw-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7c2817763f1bca0e248830bb4cb17f0529512e20b6d75f4334946a29321bbc5b"
     end
   end
 
