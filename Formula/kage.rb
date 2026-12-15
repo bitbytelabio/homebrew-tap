@@ -11,24 +11,25 @@ class Kage < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/bitbytelabio/kage/releases/download/v3.3.0/kage-3.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "972c9f8da779a8af286b9f1e0b4450e7f619f31708dd8310da660851f26b21a4"
+      url "https://github.com/bitbytelabio/kage/releases/download/v4.0.0/kage-4.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "522fae5de7859ffb6e79727eff4a9df2a3eb7c4c42cf4beed3f4475d01ff7dd1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bitbytelabio/kage/releases/download/v3.3.0/kage-3.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "802be31f1996feab07c4743a792ec825183f9c0046081e9135878d6a4774d721"
+      url "https://github.com/bitbytelabio/kage/releases/download/v4.0.0/kage-4.0.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0b4cad6261fdccd1a917d928f706e906efd8c8581389b830e19b856f724a879f"
     end
     on_intel do
-      url "https://github.com/bitbytelabio/kage/releases/download/v3.3.0/kage-3.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "182be836cd52ccb1eaf739adac3c917caf90817cd3d8ff618533e3062c242d0c"
+      url "https://github.com/bitbytelabio/kage/releases/download/v4.0.0/kage-4.0.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8c3196a7742b6d07db4e3c4d37b014ed0e41fb1da826dbd4aa02fcc03883eb9e"
     end
   end
 
   def install
     bin.install "kage", "kaged"
+    generate_completions_from_executable(bin/"kage", "completions")
   end
 
   test do
