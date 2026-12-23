@@ -1,6 +1,6 @@
 cask "kage-desktop" do
-  version "4.1.1"
-  sha256 "00ac3bd559a419a1dbf39282fbc1ab06830715d1a98a76c0ad40f1a75cfcbaf8"
+  version "4.1.2"
+  sha256 "fad95d016c5c076361a1a0e95e4b42eef0761451eb8e5bcc7cce54c41e24ddfe"
 
   url "https://github.com/bitbytelabio/kage/releases/download/v#{version}/Kage-#{version}-aarch64-apple-darwin.dmg"
   name "Kage"
